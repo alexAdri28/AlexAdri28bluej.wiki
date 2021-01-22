@@ -7,4 +7,4 @@ I have chosen cybersecurity because I feel passion it about  the new technology,
 3. [App03: Student Grades](https://github.com/alexAdri28/AlexAdri28bluej/wiki/App03:-Student-Grades)   
 4. [App04: Stock Manager](https://github.com/alexAdri28/AlexAdri28bluej/wiki/App04:-Product-Stock-Control)
 5. [App05: Stock Application](https://github.com/alexAdri28/AlexAdri28bluej/wiki/App05:-Prduct-Stock-Appliction)
-6. [App05: ZuulGame]()
+6. [App06: ZuulGame](https://github.com/alexAdri28/AlexAdri28bluej/wiki/App06:-Zuul-Game-Console-Application)
