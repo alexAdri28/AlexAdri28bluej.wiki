@@ -1,0 +1,10 @@
+# Wiki Home Page: Alex Gordillo Adriano ID: 21904142
+## Course: BSc Cyber Security
+I have chosen cybersecurity because I feel passion it about  the new technology, therefore, I think I could have a good career in this industry by helping people with these issues  
+## CO452 Lesson: Wed 10:30 Nick
+1. [App01: Lab Class]()   
+2. [App02: Ticket Machine]()   
+3. [App03: Student Grades]()   
+4. [App04: Stock Manager]()
+5. [App05: Stock Application]()
+6. [App05: ZuulGame]()
