@@ -17,13 +17,13 @@ The main() method in the Program class should create a **StockApp** which can pr
 ![Program Heading](https://github.com/BNU-CO452/BlueJ-Apps/blob/master/images/ProgramHeading.jpg)   
 Most methods accesses by the user should include good, clear messages to the user (System.out.println), and any method should print out messages to the user that cover most of the simple mistakes a user could make.  Marks will be deducted for unclear or incomplete messages to the user.
 ### Features Stage 2 - User Menu
-The first feature that is required by the user is to be offered a menu of choices.  The user will enter their choice as a word, and in the first instance the menu can just offer the following choices:-
-1. **Add** a new Product to stock list
+The first feature that is required by the user is to be offered a menu of choices.  The user will enter their choice as a word, and in the first instance, the menu can just offer the following choices:-
+1. **Add** a new Product to the stock list
 2. **Print** all the products in stock
 3. **Quit** the application
 ### Features Stage 3 - Additional Features
 Once the basic menu is working then extend the menu to offer the following additional features.  You may want to use the **StockDemo** class to add more products to the stock to make testing easier.
-1. **Remove** a product from stock list
+1. **Remove** a product from the stock list
 2. **Deliver** a quantity of product (between 1 and 100)
 3. **Sell** a quantity of product (between 1 and 100)
 4. **Print** all the products in stock
@@ -38,7 +38,7 @@ Once the basic menu is working then extend the menu to offer the following addit
 
 ### UML: Class Diagram (10 marks)
 #### Visual Paradigm
-Visual Paradigm is a full CASE (Computer Aided Software Engineering) tool that can generate code from diagrams and diagrams from code.  Only the Standard Edition and above can create a class diagram from java code.  So you can use that by downloading and installing the 1 month free trial edition or use the Enterprise Edition from BucksAnywhere.   
+Visual Paradigm is a full CASE (Computer-Aided Software Engineering) tool that can generate code from diagrams and diagrams from code.  Only the Standard Edition and above can create a class diagram from java code.  So you can use that by downloading and installing the 1-month free trial edition or use the Enterprise Edition from BucksAnywhere.   
 
 Please watch this video [How to Create Class and Use Case Diagrams using Visual Paradigm](https://www.youtube.com/watch?v=_eiKjYQ99ZM&feature=youtu.be&ab_channel=DerekPeacock)
 
@@ -74,10 +74,10 @@ Please watch this video [How to Create Class and Use Case Diagrams using Visual 
 *The student must provide a link to a text file recording (or recordings) of this testing from a terminal window*   
 
 [Tests 1 to 7.txt](https://github.com/alexAdri28/AlexAdri28bluej/blob/master/app05-stock/App05%20testing%201.txt)   
-[Tests 8 to 17.txt]()   
-
+[Tests 8 to 17.txt](https://github.com/alexAdri28/AlexAdri28bluej/blob/master/app05-stock/App05%20testing%202.txt)   
+[Tests 8 to 17.txt](https://github.com/alexAdri28/AlexAdri28bluej/blob/master/app05-stock/app05%20testing%203.txt) 
 ## Evaluation (10  Marks)
-*Imagine that Amazon were considering switching to use your java application, name the 5 most important features that you would need to add in order for it to be useable to Amazon*
+*Imagine that Amazon was considering switching to use your java application, name the 5 most important features that you would need to add in order for it to be useable to Amazon*
 * Feature 1
 * Feature 2
 * Feature 3
