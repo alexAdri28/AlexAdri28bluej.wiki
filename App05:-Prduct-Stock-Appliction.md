@@ -73,7 +73,7 @@ Please watch this video [How to Create Class and Use Case Diagrams using Visual 
 
 *The student must provide a link to a text file recording (or recordings) of this testing from a terminal window*   
 
-[Tests 1 to 7.txt]()   
+[Tests 1 to 7.txt](https://github.com/alexAdri28/AlexAdri28bluej/blob/master/app05-stock/App05%20testing%201.txt)   
 [Tests 8 to 17.txt]()   
 
 ## Evaluation (10  Marks)
