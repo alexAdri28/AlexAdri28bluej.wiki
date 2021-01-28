@@ -78,8 +78,8 @@ Please watch this video [How to Create Class and Use Case Diagrams using Visual 
 [Tests 8 to 17.txt](https://github.com/alexAdri28/AlexAdri28bluej/blob/master/app05-stock/app05%20testing%203.txt) 
 ## Evaluation (10  Marks)
 *Imagine that Amazon was considering switching to use your java application, name the 5 most important features that you would need to add in order for it to be useable to Amazon*
-* Feature 1
-* Feature 2
-* Feature 3
-* Feature 4
-* Feature 5
+*  The first feature that I can implement so amazon could consider in the future that adds a secure payment method as the one amazon has so the customer could pay with pay pal apple pay and with the card details as a developer I'm looking for ways that the clients could feel secure when they do their payments, therefore, the customer will leave positive feedback and we can grow and there other companies will be interested in the java product. 
+* Secound Feature that i think could be implimenting  is that cyber theaths that are program can track if the customer is vulnerable to hacks so the prgram will sent imdiadialy a email or text message saying "the acount that your using is vontreble  and tthere fore we can sogest to the customer to change their pasword inidially.
+* The 3rd  feature that could be impliment to the program is the tracking the delivery like  the system that amozon that where it can show the product desparthed,out for delively and when the product is been deliver sent a email to the client that order that been deliver.
+* the 4th feature that i think is important that is we can implement questioens for the clints and the can sayin what can we improve se sevice of the app so it could in better use.
+* the 5th is top have good and poligte custumer serveces for any queries  that the customer have and trying to solve with any issue.
